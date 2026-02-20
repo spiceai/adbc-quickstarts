@@ -103,6 +103,10 @@
     "name": "SQLite",
     "parent": null
   },
+  "spiceai": {
+    "name": "Spice.ai",
+    "parent": "flightsql"
+  },
   "starrocks": {
     "name": "StarRocks",
     "parent": "flightsql"

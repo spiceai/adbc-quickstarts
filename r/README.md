@@ -36,6 +36,7 @@ Simple R examples showing how to use ADBC to connect, run a query, and return th
   - [Dremio](./flightsql/dremio)
   - [GizmoSQL](./flightsql/gizmosql)
   - [InfluxDB](./flightsql/influxdb)
+  - [Spice.ai](./flightsql/spiceai)
   - [StarRocks](./flightsql/starrocks)
 - [Microsoft SQL Server](./mssql)
 - [MySQL-compatible systems](./mysql)
